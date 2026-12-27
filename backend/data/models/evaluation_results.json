@@ -1,0 +1,96 @@
+{
+  "dataset_total_jobs": 134854,
+  "personas_evaluated": 8,
+  "hit_rate_at_5": 1.0,
+  "hit_rate_at_10": 1.0,
+  "hit_rate_at_20": 1.0,
+  "mrr": 1.0,
+  "precision_at_5": 1.0,
+  "precision_at_10": 1.0,
+  "precision_at_20": 0.9875,
+  "ndcg_at_5": 1.0,
+  "ndcg_at_10": 1.0,
+  "ndcg_at_20": 0.9998,
+  "latency_benchmarks_ms": {
+    "p50": 265.99,
+    "p90": 384.58,
+    "p95": 447.82,
+    "p99": 498.42,
+    "mean": 299.1
+  },
+  "persona_results": [
+    {
+      "persona": "Full Stack Developer",
+      "target_role": "Full Stack Engineer",
+      "latency_ms": 511.07,
+      "top_match_title": "Full Stack Engineer",
+      "top_match_score": 76.7,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "Machine Learning Engineer",
+      "target_role": "Machine Learning Engineer",
+      "latency_ms": 265.51,
+      "top_match_title": "Machine Learning Engineer",
+      "top_match_score": 80.5,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "DevOps / Cloud Engineer",
+      "target_role": "DevOps Engineer",
+      "latency_ms": 266.47,
+      "top_match_title": "Linux DevOps Engineer",
+      "top_match_score": 92.9,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "Frontend Developer",
+      "target_role": "Frontend Developer",
+      "latency_ms": 265.17,
+      "top_match_title": "React Developer",
+      "top_match_score": 88.4,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "Backend Java Engineer",
+      "target_role": "Backend Java Engineer",
+      "latency_ms": 295.41,
+      "top_match_title": "Lead Java Backend Developer",
+      "top_match_score": 83.1,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "Data Engineer",
+      "target_role": "Data Engineer",
+      "latency_ms": 221.98,
+      "top_match_title": "Data Engineer",
+      "top_match_score": 76.2,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "Cybersecurity Analyst",
+      "target_role": "Security Engineer",
+      "latency_ms": 236.82,
+      "top_match_title": "Network Security Engineer",
+      "top_match_score": 73.2,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    },
+    {
+      "persona": "QA Automation Engineer",
+      "target_role": "QA Automation Engineer",
+      "latency_ms": 330.36,
+      "top_match_title": "Quality Assurance Automation Engineer -(Fulltime) - Austin, TX/Sunnyvale, CA",
+      "top_match_score": 82.7,
+      "hit_at_5": true,
+      "precision_at_10": 1.0
+    }
+  ],
+  "evaluation_timestamp": 1788706800.8519154
+}

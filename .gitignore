@@ -1,0 +1,201 @@
+# ==============================================================================
+# CareerMatch AI - Git Ignore Configuration
+# Tailored for FastAPI Backend, React 18 + Vite Frontend, Scikit-Learn ML Models,
+# SQLite Databases, and Large LinkedIn Job Postings Datasets (134k+ Postings).
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Python & Bytecode
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# ------------------------------------------------------------------------------
+# 2. Python Virtual Environments
+# ------------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ------------------------------------------------------------------------------
+# 3. Testing, Coverage & Linters
+# ------------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+
+# ------------------------------------------------------------------------------
+# 4. Jupyter Notebooks
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*-checkpoint.ipynb
+
+# ------------------------------------------------------------------------------
+# 5. Raw & Processed Datasets (Exceed GitHub 100MB File Limit)
+# ------------------------------------------------------------------------------
+# Raw multi-gigabyte LinkedIn CSVs (>6 GB combined)
+dataset/*.csv
+dataset/*.tsv
+dataset/*.zip
+dataset/*.tar.gz
+dataset/*.gz
+
+# Processed cleaned datasets (>1.3 GB)
+backend/data/raw/*.csv
+backend/data/processed/*.csv
+*.csv
+*.tsv
+
+# ------------------------------------------------------------------------------
+# 6. Machine Learning Models, Embeddings & Large Matrices
+# ------------------------------------------------------------------------------
+# Large TF-IDF sparse matrix (~500 MB), metadata parquet (~11 MB), and joblib artifacts
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Model directory outputs
+models/*
+!models/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+backend/data/models/*.joblib
+backend/data/models/*.parquet
+backend/data/models/*.npy
+
+# ------------------------------------------------------------------------------
+# 7. SQLite Databases & Local Storage
+# ------------------------------------------------------------------------------
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/data/*.db
+backend/data/*.sqlite*
+
+# ------------------------------------------------------------------------------
+# 8. Node / Frontend (React 18, Vite 5, Tailwind CSS)
+# ------------------------------------------------------------------------------
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+frontend/dist/
+frontend/node_modules/
+*.local
+.npm/
+.eslintcache
+.parcel-cache/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------------------------
+# 9. Environment Variables & Secret Credentials
+# ------------------------------------------------------------------------------
+.env
+**/.env
+*.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Preserve template files
+!.env.example
+!**/.env.example
+
+# ------------------------------------------------------------------------------
+# 10. Temporary, Log & Upload Files
+# ------------------------------------------------------------------------------
+*.log
+logs/
+scratch/
+tmp/
+temp/
+backend/uploads/
+uploads/
+
+# ------------------------------------------------------------------------------
+# 11. Operating System & IDE Files
+# ------------------------------------------------------------------------------
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+# IDEs & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ------------------------------------------------------------------------------
+# 12. Directory Structure Preservation
+# ------------------------------------------------------------------------------
+# Keep empty directory structure in git
+!.gitkeep
+!**/.gitkeep

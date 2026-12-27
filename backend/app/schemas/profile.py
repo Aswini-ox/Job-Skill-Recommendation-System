@@ -1,0 +1,1 @@
+# UserProfile Pydantic schema
